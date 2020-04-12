@@ -1,5 +1,2 @@
-# Product Information
-ProjectLucy a [hybrid stateless password manager](https://github.com/TheAbyssBr0/ProjectLucy/wiki/Hybrid-Stateless-Password-manager).
-
-## Author
-All the code in this repository was written by Shakib Rahman.
+# Information
+ProjectLucy a [hybrid stateless password manager](https://github.com/TheAbyssBr0/ProjectLucy/wiki/Hybrid-Stateless-Password-manager). It is a collection of my contributions to a group project I did during my second year at university for an introductory software engineering course and some other bits that I added afterwards so that it is a complete and functional piece of software while still being written fully by myself.
