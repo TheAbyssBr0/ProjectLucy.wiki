@@ -1,5 +1,5 @@
 # Version naming convention:
-  TBD
+  None: I'm not gonna add anymore features to this so this will be the only version.
 
 # GUI developers
 ## User input restrictions
