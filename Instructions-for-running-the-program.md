@@ -1,0 +1,1 @@
+Just get the zip file for linux/windows off the binaries folder!
